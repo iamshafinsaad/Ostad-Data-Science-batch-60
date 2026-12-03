@@ -1,1 +1,26 @@
+# Module 02: Python Data Structures & Functions
 
+**Duration:** August 6 – August 15, 2026  
+**Course:** Data Science and Machine Learning with Python (Ostad)
+
+---
+
+## Key Topics Learned
+
+### 1. Understanding Data Structures and Functions (August 6)
+- **Lists & List Methods:** Creating, indexing, slicing, and modifying lists using built-in methods.
+- **Dictionaries:** Storing and accessing data using key-value pairs.
+- **Functions:** Writing reusable code blocks, handling parameters and arguments, keyword arguments, default parameter values, and `return` statements.
+
+### 2. Advanced Data Structures and Comparison (August 9)
+- **Sets:** Working with unique elements and set operations (`Union`, `Intersection`, `Difference`).
+- **Tuples:** Creating immutable sequences, tuple unpacking, and comparing tuples.
+- **List vs. Tuple:** Understanding key differences in mutability, performance, and use cases.
+
+---
+
+## Assessments & Performance
+
+- **Module 2 Assignment** *(Aug 10 – Aug 15)*: **10 / 10**
+- **Module 2 Quiz** *(Aug 10 – Aug 12)*: **10 / 10**
+- **Module 2 Live Test** *(Aug 11)*: **10 / 10**
