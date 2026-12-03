@@ -1,0 +1,24 @@
+# Module 04: SQL & Relational Database Management
+
+**Duration:** August 23 – September 2, 2026  
+**Course:** Data Science and Machine Learning with Python (Ostad)
+
+---
+
+## Key Topics Learned
+
+### 1. Introduction to SQL and Basic Queries (August 23)
+- **Database Fundamentals:** Understanding Relational Database Management Systems (RDBMS) and Database Normalization.
+- **Basic Querying:** Retrieving and filtering data using `SELECT` statements, `WHERE` clauses, and sorting results with `ORDER BY`.
+
+### 2. Advanced SQL Operations (August 27)
+- **SQL Joins:** Combining data across multiple tables using `INNER`, `LEFT`, `RIGHT`, and `FULL` joins.
+- **Set Operations:** Merging and comparing query results using `UNION`, `INTERSECT`, and `EXCEPT`.
+
+---
+
+## Assessments & Performance
+
+- **Module 4 Assignment** *(Aug 29 – Sep 2)*: **10 / 10**
+- **Module 4 Quiz** *(Aug 29 – Aug 31)*: **10 / 10**
+- **Module 4 Live Test** *(Aug 31)*: **10 / 10**
