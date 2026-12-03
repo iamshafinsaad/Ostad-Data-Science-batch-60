@@ -1,0 +1,27 @@
+# Module 01: Python Fundamentals, Logic & Loops
+
+**Duration:** July 28 – August 6, 2026  
+**Course:** Data Science and Machine Learning with Python (Ostad)
+
+---
+
+## Key Topics Learned
+
+### 1. Orientation Class (July 28)
+- **Course Overview:** Understanding the learning roadmap, tools setup, and workflow for Data Science and Machine Learning with Python.
+
+### 2. Unlocking the Power of Variables and Logic (July 30)
+- **Variables & Data Types:** Working with core Python data types and understanding dynamic typing.
+- **Conditional Logic:** Writing decision-making code using `if` statements along with logical, comparison, relational, and conditional operators.
+
+### 3. Loops, Strings, and Smart Operations (August 2)
+- **Control Flow & Loops:** Automating repetitive tasks using `for` loops, `while` loops, and controlling loop execution with `break` and `continue` statements.
+- **Strings & Math Operations:** Manipulating text strings, applying arithmetic operations, understanding operator precedence, and using built-in math functions.
+
+---
+
+## Assessments & Performance
+
+- **Module 1 Assignment** *(Aug 3 – Aug 6)*: **10 / 10**
+- **Module 1 Quiz** *(Aug 3 – Aug 5)*: **9 / 10**
+- **Module 1 Live Test** *(Aug 4)*: **10 / 10**
