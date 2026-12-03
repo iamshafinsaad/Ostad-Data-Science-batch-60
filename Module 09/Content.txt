@@ -1,0 +1,25 @@
+# Module 09: Interactive Data Visualization, Dashboards & EDA Project
+
+**Duration:** October 1 – October 9, 2026  
+**Course:** Data Science and Machine Learning with Python (Ostad)
+
+---
+
+## Key Topics Learned
+
+### 1. Advanced Data Visualization Techniques (October 1)
+- **Network & Interactive Visualization:** Visualizing complex relational networks and creating statistical plots using Seaborn.
+
+### 2. Dashboard and Visual Analytics (October 4)
+- **Dashboard Design & Development:** Building interactive visual analytics dashboards using Plotly.
+
+### 3. Hands-on Project Class (October 8)
+- **Project:** *Exploratory Data Analysis (EDA)* — Conducting end-to-end exploratory data analysis and visual storytelling on a real-world dataset.
+
+---
+
+## Assessments & Performance
+
+- **Module 9 Assignment** *(Oct 6 – Oct 9)*: **5 / 10** *(Late Submission)*
+- **Module 9 Quiz** *(Oct 6 – Oct 9)*: **9 / 10**
+- **Module 9 Live Test** *(Oct 7)*: **10 / 10**
