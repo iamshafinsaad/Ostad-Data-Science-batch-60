@@ -1,0 +1,27 @@
+# Module 06: Advanced Pandas, Data Cleaning & Project Work
+
+**Duration:** September 6 – September 17, 2026  
+**Course:** Data Science and Machine Learning with Python (Ostad)
+
+---
+
+## Key Topics Learned
+
+### 1. Pandas Data Manipulation Basics (September 6)
+- **Data Loading:** Importing datasets into Pandas from external files such as CSV and Excel.
+- **Data Selection & Filtering:** Indexing, slicing, and filtering specific rows and columns in DataFrames.
+
+### 2. NumPy Attributes & Advanced Pandas Operations (September 13)
+- **Data Cleaning:** Identifying and handling missing values by dropping or filling null entries.
+- **Data Aggregations:** Summarizing data using basic statistical functions including `sum()`, `mean()`, `median()`, and `count()`.
+
+### 3. Hands-on Project Class (September 15)
+- **Project:** *Data Analysis Using Pandas* — Applying data loading, cleaning, filtering, and aggregation techniques on a real-world dataset.
+
+---
+
+## Assessments & Performance
+
+- **Module 6 Assignment** *(Sep 14 – Sep 17)*: **10 / 10**
+- **Module 6 Quiz** *(Sep 14 – Sep 16)*: **10 / 10**
+- **Module 6 Live Test** *(Sep 15)*: **10 / 10**
