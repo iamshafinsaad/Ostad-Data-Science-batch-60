@@ -1,0 +1,24 @@
+# Module 05: Data Manipulation with NumPy & Pandas
+
+**Duration:** September 1 – September 8, 2026  
+**Course:** Data Science and Machine Learning with Python (Ostad)
+
+---
+
+## Key Topics Learned
+
+### 1. Introduction to NumPy (September 1)
+- **NumPy Fundamentals:** Understanding numerical computing in Python, creating and manipulating N-dimensional arrays (`ndarray`), array indexing, slicing, and vectorized mathematical operations.
+
+### 2. Introduction to Pandas (September 3)
+- **Pandas Core Concepts:** Overview of Pandas for data manipulation and analysis.
+- **Pandas Data Structures:** Working with 1D labeled arrays (`Series`) and 2D tabular data (`DataFrame`).
+- **DataFrame Basics:** Creating, inspecting, and organizing DataFrames from various data sources.
+
+---
+
+## Assessments & Performance
+
+- **Module 5 Assignment** *(Sep 5 – Sep 8)*: **10 / 10**
+- **Module 5 Quiz** *(Sep 5 – Sep 7)*: **10 / 10**
+- **Module 5 Live Test** *(Sep 7)*: **10 / 10**
