@@ -1,0 +1,26 @@
+# Module 03: Object-Oriented Programming (OOP) in Python
+
+**Duration:** August 16 – August 26, 2026  
+**Course:** Data Science and Machine Learning with Python (Ostad)
+
+---
+
+## Key Topics Learned
+
+### 1. Introduction to OOP Concepts (August 16)
+- **Core Concepts:** Understanding Object-Oriented Programming (OOP), Classes, and Objects.
+- **Methods & Constructors:** Introducing methods, default constructors, and parameterized constructors.
+- **Basics of Control & Structure:** Using the `pass` statement and an introduction to Inheritance.
+
+### 2. The Four Pillars of OOP (August 20)
+- **Inheritance:** Implementing Single, Hierarchical, Multilevel, and Multiple Inheritance.
+- **Polymorphism:** Understanding and applying Method Overloading and Method Overriding.
+- **Encapsulation:** Securing and bundling data and methods within classes.
+
+---
+
+## Assessments & Performance
+
+- **Module 3 Assignment** *(Aug 22 – Aug 26)*: **10 / 10**
+- **Module 3 Quiz** *(Aug 22 – Aug 24)*: **10 / 10**
+- **Module 3 Live Test** *(Aug 24)*: **10 / 10**
