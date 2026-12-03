@@ -1,0 +1,24 @@
+# Module 08: Data Visualization with Matplotlib & Advanced Techniques
+
+**Duration:** September 24 – October 3, 2026  
+**Course:** Data Science and Machine Learning with Python (Ostad)
+
+---
+
+## Key Topics Learned
+
+### 1. Introduction to Data Visualization and Types (September 24)
+- **Exploratory Data Analysis (EDA):** Visualizing data patterns, trends, and distributions.
+- **Time Series & Geospatial Data:** Plotting time-based sequences and geographical data using Matplotlib.
+
+### 2. Advanced Data Visualization Techniques (September 27)
+- **Text & Document Visualization:** Representing unstructured textual data visually.
+- **Multidimensional & Comparative Visualization:** Plotting complex multi-variable datasets and embedding-based comparisons.
+
+---
+
+## Assessments & Performance
+
+- **Module 8 Assignment** *(Sep 29 – Oct 3)*: **10 / 10**
+- **Module 8 Quiz** *(Sep 29 – Oct 1)*: **10 / 10**
+- **Module 8 Live Test** *(Sep 30)*: **9 / 10**
